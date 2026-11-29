@@ -11,7 +11,7 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 ## [v1.10.1](https://github.com/Altarok/gantt-this/releases/tag/1.10.1), 2026-11-29
 
-**Tooltip Features**
+***Tooltip* Features**
 
 - Timespan dates now split in 2 lines.
 - Dates now preceded with full name of weekday. (e.g. "Monday, ...")
