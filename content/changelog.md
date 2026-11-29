@@ -14,8 +14,9 @@ See [[roadmap|Roadmap]] for upcoming features.
 **Tooltip Features**
 
 - Timespan dates now split in 2 lines.
-- Dates now preceded with full name of weekday.
+- Dates now preceded with full name of weekday. (e.g. "Monday, ...")
 - Rendering of absolute day now includes a comma after every 4 characters. Same for very big repetition cycles.
+- Tooltips dates now append the specific sub-unit name within the parent time unit when applicable. (e.g. "... in the hour of 'Witching'")
 
 ## [v1.10.0](https://github.com/Altarok/gantt-this/releases/tag/1.10.0), 2026-11-27
 
