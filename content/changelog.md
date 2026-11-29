@@ -9,6 +9,14 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 ---
 
+## [v1.10.1](https://github.com/Altarok/gantt-this/releases/tag/1.10.1), 2026-11-29
+
+**Tooltip Features**
+
+- Timespan dates now split in 2 lines.
+- Dates now preceded with full name of weekday.
+- Rendering of absolute day now includes a comma after every 4 characters. Same for very big repetition cycles.
+
 ## [v1.10.0](https://github.com/Altarok/gantt-this/releases/tag/1.10.0), 2026-11-27
 
 **Features**
@@ -46,8 +54,10 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 **Features**
 
-- [*] **Faster rendering and zoom**: Calendar axis ticks as well as timespan events (bars and eras) now render much faster.
-- **Positional date input shortcuts**: Support shorthand syntax in event dates, including omitted leading units, trailing delimiter fill (e.g., `2.`), and `x*n` repetitions (including valid combinations).
+- [*] **Faster rendering and zoom**: Calendar axis ticks as well as timespan events (bars and eras) now render much
+  faster.
+- **Positional date input shortcuts**: Support shorthand syntax in event dates, including omitted leading units,
+  trailing delimiter fill (e.g., `2.`), and `x*n` repetitions (including valid combinations).
 - **Configurable codeblock chart width**: Added `width` support for codeblock charts.
 - **Optional mouse-wheel scrolling**: Added new setting to toggle mouse-wheel scrolling behavior (default: `true`).
 - **Other**: New human-readable warnings added, updated dependencies.
@@ -135,7 +145,8 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 - **Bugfixes**
     - **Tooltips**: Fixed issue where crucial settings were not reloaded on tooltip render.
-    - **Event Arrows**: Ensured predecessor data is loaded properly even when highlighting and connecting features are turned off.
+    - **Event Arrows**: Ensured predecessor data is loaded properly even when highlighting and connecting features are
+      turned off.
 
 - **Refactoring of Redraw Logic**
     - Refined redraw triggers by adding an isManual flag to bypass redraw cooldowns.
@@ -153,15 +164,19 @@ See [[roadmap|Roadmap]] for upcoming features.
 ## [v1.6.11](https://github.com/Altarok/gantt-this/releases/tag/1.6.11), 2026-10-22
 
 - **Features**
-    - Enable event start and end date properties to be wrapped in square brackets, like `gantt-start: [[2026-10-22]]`. Use this to link to your daily notes.
+    - Enable event start and end date properties to be wrapped in square brackets, like `gantt-start: [[2026-10-22]]`.
+      Use this to link to your daily notes.
     - Update library dependencies.
 
 ## [v1.6.10](https://github.com/Altarok/gantt-this/releases/tag/1.6.10), 2026-10-22
 
 - **Features**
-    - **Tooltips**: Added event date to tooltips for non-repeating events, formatted according to the configured output option.
-    - **Local Chart Settings**: Extended the UI of chart-specific settings, introducing initial configuration options for testing.
-    - **Diagnostics & Error Handling**: Improved text clarity across the diagnostics popup and added structured parsing for YAMLParseError instances to assist with custom calendar configuration issues.
+    - **Tooltips**: Added event date to tooltips for non-repeating events, formatted according to the configured output
+      option.
+    - **Local Chart Settings**: Extended the UI of chart-specific settings, introducing initial configuration options
+      for testing.
+    - **Diagnostics & Error Handling**: Improved text clarity across the diagnostics popup and added structured parsing
+      for YAMLParseError instances to assist with custom calendar configuration issues.
     - **Internal Optimizations**: Refined resource management and lifecycle handling behind the scenes.
 
 - **Bugfix**
