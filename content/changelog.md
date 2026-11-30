@@ -11,7 +11,7 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 ## [v1.11.0](https://github.com/Altarok/gantt-this/releases/tag/1.11.0), 2026-11-30
 
-***Bases* Features**
+***Bases* Feature**
 
 - Enable grouping by Bases, with fallback to the gantt-group frontmatter property when ungrouped.
 
