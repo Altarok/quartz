@@ -13,7 +13,7 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 **Features**
 
-- Enable grouping by Bases, with fallback to the gantt-group frontmatter property when ungrouped.
+- Enable grouping by Bases, with fallback to the `gantt-group` frontmatter property when ungrouped.
 - Spread calendar axis ticks from `day 1` instead of from `day 0`.
 - Improved search for predecessor + successors: remove header and custom alias from internal Markdown links.
 
@@ -26,9 +26,9 @@ See [[roadmap|Roadmap]] for upcoming features.
 ***Tooltip* Features**
 
 - Timespan dates now split in 2 lines.
-- Dates now preceded with full name of weekday. (e.g. "Monday, ...")
+- Dates now preceded with full name of weekday. (e.g. `"Monday, ..."`)
 - Rendering of absolute day now includes a comma after every 4 characters. Same for very big repetition cycles.
-- Tooltips dates now append the specific sub-unit name within the parent time unit when applicable. (e.g. "... in the hour of 'Witching'")
+- Tooltips dates now append the specific sub-unit name within the parent time unit when applicable. (e.g. `"... in the hour of 'Witching'"`)
 
 ## [v1.10.0](https://github.com/Altarok/gantt-this/releases/tag/1.10.0), 2026-11-27
 
