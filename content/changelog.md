@@ -11,9 +11,15 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 ## [v1.11.0](https://github.com/Altarok/gantt-this/releases/tag/1.11.0), 2026-11-30
 
-***Bases* Feature**
+**Feature**
 
 - Enable grouping by Bases, with fallback to the gantt-group frontmatter property when ungrouped.
+- Focus calendar axis ticks on day one instead of day zero.
+- Improved search for predecessor + successors: remove header and custom alias from internal Markdown links.
+
+**Bugfix**
+
+- Duplicate arrows prevented.
 
 ## [v1.10.1](https://github.com/Altarok/gantt-this/releases/tag/1.10.1), 2026-11-29
 
