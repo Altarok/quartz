@@ -14,7 +14,7 @@ See [[roadmap|Roadmap]] for upcoming features.
 **Feature**
 
 - Enable grouping by Bases, with fallback to the gantt-group frontmatter property when ungrouped.
-- Spread calendar axis ticks on day one instead of day zero.
+- Spread calendar axis ticks from `day 1` instead of from `day 0`.
 - Improved search for predecessor + successors: remove header and custom alias from internal Markdown links.
 
 **Bugfix**
