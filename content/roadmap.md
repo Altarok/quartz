@@ -11,7 +11,7 @@ See [[changelog|Changelog]] for implemented features.
 
 > The following list is not exhaustive. It contains only features confirmed for implementation. See [[#Unsorted ideas|below]] for a list of unsorted ideas.
 
-## Features to come, by priority
+## Requested features to come, by priority
 
 - [+] Recurring events. - _CePeU and others_ ([[changelog|v1.4.0]])
 - [+] Show Bases formulas in tooltip. - _HanaGrace_ ([[changelog|v1.4.3]])
