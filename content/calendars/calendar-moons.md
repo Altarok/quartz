@@ -1,5 +1,5 @@
 ---
-title: Calendar Moons
+title: Moons
 tags:
   - yaml/optional
 last-upated-plugin-version: 1.7.1
@@ -77,6 +77,8 @@ Below is the moon section of a [[calendars/|Calendar Configuration]] example fea
 > ![tip] Moons get drawn in order
 > The first one gets drawn behind all others, it is basically the furthest from your planet.
 > The last one is the closest to your planet.
+
+![Showcase with moons with differnt phase count](images/many-moons-different-phases.png)
 
 ```yaml
 moons:
