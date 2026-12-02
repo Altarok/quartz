@@ -74,7 +74,7 @@ The `cycle` determines the period of the orbit, while `offset` positions the bas
 
 Below is the moon section of a [[calendars/|Calendar Configuration]] example featuring custom offsets, cycle lengths, colors, and phase configurations:
 
-> ![tip] Moons get drawn in order
+> [!tip] Moons get drawn in order
 > The first one gets drawn behind all others, it is basically the furthest from your planet.
 > The last one is the closest to your planet.
 
