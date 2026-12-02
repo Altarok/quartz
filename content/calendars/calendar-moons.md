@@ -78,8 +78,6 @@ Below is the moon section of a [[calendars/|Calendar Configuration]] example fea
 > The first one gets drawn behind all others, it is basically the furthest from your planet.
 > The last one is the closest to your planet.
 
-![Showcase with moons with differnt phase count](images/many-moons-different-phases.png)
-
 ```yaml
 moons:
   # Legendary Blood Moon with custom phase resolution
@@ -94,3 +92,6 @@ moons:
     # Secondary Fast Moon with minimal configuration (no color, short notation)
   - {cycle: 12.72, offset: 2.5}
 ```
+
+![Showcase with moons with differnt phase count](images/many-moons-different-phases.png)
+
