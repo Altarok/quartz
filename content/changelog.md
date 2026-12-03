@@ -18,7 +18,7 @@ See [[roadmap|Roadmap]] for upcoming features.
     - `Open to the right`
     - `Open in new window`
     - `Change event shape`
-    - `Change event group` - prevented when Bases' query results are grouped.
+    - `Change event group` - prevented when Bases query results are grouped.
     - `Change event Icon`
     - `Show in system explorer`
 - Enable tooltip and context menu for era events while preserving mouse panning over eras.
