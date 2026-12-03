@@ -27,7 +27,8 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 **Other**
 
-- Update dependencies and minor improvements.
+- Update dependencies.
+- Minor improvements.
 
 ## [v1.11.0](https://github.com/Altarok/gantt-this/releases/tag/1.11.0), 2026-11-30
 
