@@ -9,6 +9,26 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 ---
 
+## [v1.12.0](https://github.com/Altarok/gantt-this/releases/tag/1.12.0), 2026-12-03
+
+**Features**
+
+- Expanded event context menu. Added menu items include:
+    - `Open in new tab`
+    - `Open to the right`
+    - `Open in new window`
+    - `Change event shape`
+    - `Change event group` - prevented when Bases' query results are grouped.
+    - `Change event Icon`
+    - `Show in system explorer`
+- Enable tooltip and context menu for era events while preserving mouse panning over eras.
+    - Updated tooltip hints for era events.
+- Added support for differing iterating moon cycles.
+
+**Other**
+
+- Update dependencies and minor improvements.
+
 ## [v1.11.0](https://github.com/Altarok/gantt-this/releases/tag/1.11.0), 2026-11-30
 
 **Features**
