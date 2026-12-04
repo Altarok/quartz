@@ -13,7 +13,7 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 **Context Menu Features**
 
-- Add `remove` button to context menu items `shape`, `group` and `icon`.
+- Add `remove` button to context menu items `group` `shape`, and `icon`.
 - Add `color` button to context menu items `shape` and `icon`. Add color picker.
 
 ## [v1.12.0](https://github.com/Altarok/gantt-this/releases/tag/1.12.0), 2026-12-03
