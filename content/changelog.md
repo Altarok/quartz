@@ -9,6 +9,12 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 ---
 
+## [v1.12.1](https://github.com/Altarok/gantt-this/releases/tag/1.12.0), 2026-12-04
+
+**Context Menu Features**
+
+- Add `remove` button to context menu items `shape`, `group` and `icon`.
+
 ## [v1.12.0](https://github.com/Altarok/gantt-this/releases/tag/1.12.0), 2026-12-03
 
 **Features**
