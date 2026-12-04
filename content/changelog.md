@@ -49,7 +49,7 @@ See [[roadmap|Roadmap]] for upcoming features.
 - Timespan dates now split in 2 lines.
 - Dates now preceded with full name of weekday. (e.g. `"Monday, ..."`)
 - Rendering of absolute day now includes a comma after every 4 characters. Same for very big repetition cycles.
-- Tooltips dates now append the specific sub-unit name within the parent time unit when applicable. (e.g. `"... in the hour of 'Witching'"`)
+- Tooltips dates now append the specific subunit name within the parent time unit when applicable. (e.g. `"... in the hour of 'Witching'"`)
 
 ## [v1.10.0](https://github.com/Altarok/gantt-this/releases/tag/1.10.0), 2026-11-27
 
@@ -239,11 +239,11 @@ See [[roadmap|Roadmap]] for upcoming features.
 - **Toolbar Features**
     - Icon of diagnostics button now orange when your data is partially invalid.
         - Popup now shows plugin version.
-    - Group visibility toggle dropdown now ..
-        1. .. longer to contain more groups.
-        2. .. sorted alpha-numerically.
-        3. .. contains unregistered groups.
-        4. .. marks those unregistered groups with an asterisk.
+    - Group visibility toggle dropdown now ...
+        1. longer to contain more groups.
+        2. sorted alpha-numerically.
+        3. contains unregistered groups.
+        4. marks those unregistered groups with an asterisk.
 
 ## [v1.6.6](https://github.com/Altarok/gantt-this/releases/tag/1.6.6), 2026-10-18
 
@@ -252,7 +252,7 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 - **Other**
     - Extended list of possible errors for diagnostics popup.
-    - Merge event handling -> bring vertical panning to mobile version.
+    - Merged event handling, bring vertical panning to mobile version.
 
 ## [v1.6.5](https://github.com/Altarok/gantt-this/releases/tag/1.6.5), 2026-10-16
 
@@ -415,19 +415,19 @@ This enables you to use the more natural Gregorian calendar used outside of astr
 **Features**
 
 - Toolbar improvements:
-    - Bar, Point and Group are now icon buttons by @CePeU in #6
-    - Added faster tooltips
-    - Toolbar can now be moved to below Gantt chart with new setting
-- Use filename as fallback tooltip title if event's name-property is empty
-- CSS improvements
+    - Bar, Point and Group are now icon buttons by @CePeU in #6.
+    - Added faster tooltips.
+    - Toolbar can now be moved to below Gantt chart with new setting.
+- Use filename as fallback tooltip title if event's name-property is empty.
+- CSS improvements.
 
 **Bugfixes**
 
-- Removed default group 'general' from event creation
-    - -> Group can now contain vertical-line events and eras
-- Zoom and Pan buttons no longer broken when upper and lower bound given
-- Edge case behaviour on maximum zoom no longer broken
-    - Maximum zoom now shows 4 dates
+- Removed default group 'general' from event creation.
+    - Group can now contain vertical-line events and eras.
+- Zoom and Pan buttons no longer broken when upper and lower bound given.
+- Edge case behavior on maximum zoom no longer broken.
+    - Maximum zoom now shows 4 dates.
 
 ## [v1.2.2](https://github.com/Altarok/gantt-this/releases/tag/1.2.2), 2026-08-28
 
@@ -525,7 +525,7 @@ This enables you to use the more natural Gregorian calendar used outside of astr
     - Set up a lower and upper date range for each chart individually (which will reference your default calendar)
     - See the amount of found events in the top-left corner
 - Stars and octagons are available
-- Release done because the last one failed due to GitHub hickup. This should have been 1.1.0
+- Release done because the last one failed due to GitHub hiccup. This should have been 1.1.0
 
 ## [v1.0.3](https://github.com/Altarok/gantt-this/releases/tag/1.0.3), 2026-08-16
 
@@ -564,13 +564,13 @@ This enables you to use the more natural Gregorian calendar used outside of astr
 ## [v1.0.0](https://github.com/Altarok/gantt-this/releases/tag/1.0.0), 2026-08-13
 
 - Improved *mobile support* with touch events.
-- Added panning with CTRL key (Win + MacOS).
+- Added panning with CTRL key (Win + macOS).
 - Added n-cornered shapes function and added triangle and hexagon as displayTypes by @CePeU
     - Added n-shaped overlays
 - Added pentagon as symbol type and fixed hexagon and diamond classes by @CePeU
 - Added start- and end days for calendars. They can end now instead of going forever.
 - Added attribute 'displayName' to events and calendars. Use `""` to not show any name.
-- Added optional post-scriptum for calendar dates ("BC"/"AD").
+- Added optional post-script for calendar dates ("BC"/"AD").
 - Settings
     - Make zoom and pan controls switchable
     - Add ribbon icon
