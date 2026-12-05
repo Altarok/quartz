@@ -9,6 +9,10 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 ---
 
+## [v1.12.2](https://github.com/Altarok/gantt-this/releases/tag/1.12.2), 2026-12-05
+
+**Feature**: Prevent issue with duplicate filenames in context menu.
+
 ## [v1.12.1](https://github.com/Altarok/gantt-this/releases/tag/1.12.1), 2026-12-04
 
 **Context Menu Features**
