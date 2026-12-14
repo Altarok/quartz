@@ -9,6 +9,10 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 ---
 
+## [v1.13.0](https://github.com/Altarok/gantt-this/releases/tag/1.13.0), 2026-12-14
+
+**Feature**: Add time diff measurement ruler to context menu.
+
 ## [v1.12.2](https://github.com/Altarok/gantt-this/releases/tag/1.12.2), 2026-12-05
 
 **Feature**: Prevent issue with duplicate filenames in context menu.
