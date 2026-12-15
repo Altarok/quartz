@@ -9,6 +9,15 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 ---
 
+## [v1.13.2](https://github.com/Altarok/gantt-this/releases/tag/1.13.2), 2026-12-15
+
+**Feature**: Time Diff shortened ...
+
+- to `"+-0 days"` when there's no diff.
+- to omit the `estimate diff` when it equals the `absolute diff`.
+- in the `estimate diff`; add 1 decimal place when the year is below 100.
+- in the `estimate diff`; add 2 decimal places when the year is below 10.
+
 ## [v1.13.1](https://github.com/Altarok/gantt-this/releases/tag/1.13.1), 2026-12-15
 
 **Bugfix**: Enable showing files in system explorer when a frontmatter property defines a header to link to. Header no longer linked to filepath.
