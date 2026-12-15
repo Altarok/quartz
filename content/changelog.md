@@ -1,6 +1,6 @@
 ---
 title: Changelog
-last-upated-plugin-version: 1.13.0
+last-upated-plugin-version: 1.13.1
 ---
 
 See [[roadmap|Roadmap]] for upcoming features.
@@ -8,6 +8,10 @@ See [[roadmap|Roadmap]] for upcoming features.
 > Disclaimer: Mentioned frontmatter properties represent their default keys; you may have renamed them in your vault.
 
 ---
+
+## [v1.13.1](https://github.com/Altarok/gantt-this/releases/tag/1.13.1), 2026-12-15
+
+**Bugfix**: Enable showing files in system explorer when a frontmatter property defines a header to link to. Header no longer linked to filepath.
 
 ## [v1.13.0](https://github.com/Altarok/gantt-this/releases/tag/1.13.0), 2026-12-14
 
