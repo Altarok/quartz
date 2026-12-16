@@ -21,7 +21,7 @@ See [[changelog|Changelog]] for implemented features.
 - [+] Make groups and calendars renameable. - _tararaboomdere_ ([[changelog|v1.6.12]])
 - [+] Keep toolbar visible while scrolling over the chart. ([[changelog|v1.5.3]])
 - [+] Apply the calendar's optional `outputFormat` property to tooltip dates. - _CePeU_
-- [?] Add hover events for eras. - _Coehoorn_
+- [+] Add hover events for eras. - _Coehoorn_
 - [+] Add weeks to calendar YAML. - _WolfWearingWolfPants_ ([[changelog|v1.7.1]])
     - [3] Optional reset at year / month.
     - [4] Optional ignore in intercalary festival days.
