@@ -9,6 +9,18 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 ---
 
+## [v1.13.3](https://github.com/Altarok/gantt-this/releases/tag/1.13.3), 2026-12-18
+
+**Features**
+
+- Cleaned and shortened dates in tooltips and the time-difference measurement readout.
+- Added 6 new error messages for time-of-day validation and parsing, plus additional error definitions.
+- Added groundwork for an isEstimate date prefix (prep only; user-facing behavior may still be limited).
+
+**Bugfix**
+
+- Fixed file paths and linked headers joining together incorrectly.
+
 ## [v1.13.2](https://github.com/Altarok/gantt-this/releases/tag/1.13.2), 2026-12-15
 
 **Feature**: Time Diff shortened ...
@@ -20,7 +32,8 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 ## [v1.13.1](https://github.com/Altarok/gantt-this/releases/tag/1.13.1), 2026-12-15
 
-**Bugfix**: Enable showing files in system explorer when a frontmatter property defines a header to link to. Header no longer linked to filepath.
+**Bugfix**: Enable showing files in system explorer when a frontmatter property defines a header to link to. Header no
+longer linked to filepath.
 
 ## [v1.13.0](https://github.com/Altarok/gantt-this/releases/tag/1.13.0), 2026-12-14
 
@@ -77,7 +90,8 @@ See [[roadmap|Roadmap]] for upcoming features.
 - Timespan dates now split in 2 lines.
 - Dates now preceded with full name of weekday. (e.g. `"Monday, ..."`)
 - Rendering of absolute day now includes a comma after every 4 characters. Same for very big repetition cycles.
-- Tooltips dates now append the specific subunit name within the parent time unit when applicable. (e.g. `"... in the hour of 'Witching'"`)
+- Tooltips dates now append the specific subunit name within the parent time unit when applicable. (e.g.
+  `"... in the hour of 'Witching'"`)
 
 ## [v1.10.0](https://github.com/Altarok/gantt-this/releases/tag/1.10.0), 2026-11-27
 
