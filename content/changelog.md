@@ -15,7 +15,7 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 - Cleaned and shortened dates in tooltips and the time-difference measurement readout.
 - Added 6 new error messages for time-of-day validation and parsing, plus additional error definitions.
-- Added groundwork for an isEstimate date prefix (prep only; user-facing behavior may still be limited).
+- Added groundwork for an isEstimate date prefix (prep only).
 
 **Bugfix**
 
