@@ -9,6 +9,18 @@ See [[roadmap|Roadmap]] for upcoming features.
 
 ---
 
+## [v1.13.3](https://github.com/Altarok/gantt-this/releases/tag/1.13.3), 2026-12-18
+
+**Features**
+
+- Cleaned and shortened dates in tooltips, context menu and the time-diff measurement readout.
+- Added 6 new error messages for time-of-day validation and parsing, plus additional error definitions.
+- Added groundwork for an optional `isEstimate` date prefix (prep only).
+
+**Bugfix**
+
+- Fixed file paths and linked headers joining together incorrectly.
+
 ## [v1.13.2](https://github.com/Altarok/gantt-this/releases/tag/1.13.2), 2026-12-15
 
 **Feature**: Time Diff shortened ...
